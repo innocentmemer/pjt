@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "your-provider-item-id",
+      "title": "Example title from your authorized feed",
+      "description": "Optional description",
+      "poster": "https://cdn.example.org/poster.jpg",
+      "pageUrl": "https://www.xnxx.com/video/example",
+      "videoUrl": "https://cdn.example.org/video.mp4",
+      "genres": ["Example"],
+      "releaseInfo": "2026"
+    }
+  ]
+}

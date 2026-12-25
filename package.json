@@ -1,0 +1,15 @@
+{
+  "name": "stremio-multisource-addon",
+  "version": "2.0.0",
+  "private": true,
+  "description": "A configurable Stremio multi-source catalog with authorized JSON feed adapters.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "make-config": "node make-config.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {}
+}
